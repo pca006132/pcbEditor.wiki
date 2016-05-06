@@ -30,7 +30,7 @@ setting = PcbSettings.getChain(settingCommand);
     * setBaseCase(String 方块id, byte 数据值)  
       设置盒子模式基底(上下方)的方块id及数据值
 
-PcbToOOC.getOOC(String pcb, CBChain mode)的输出为String[] *因为可能会多于一个OOC，这视乎命令的长度
+`PcbToOOC.getOOC(String pcb, CBChain mode)`的输出为String[] *因为可能会多于一个OOC，这视乎命令的长度
 可能会抛出PcbParseException，异常的情况会在message里描述
 
-如需检查有没有cond的错误(在cond的位置转向)，请使用PcbToOOC.checkForCondDir() *return String, 会汇报哪行的cond位置出现了转向的情况，length() == 0就是没问题
+如需检查有没有cond的错误(在cond的位置转向)，请使用`PcbToOOC.checkForCondDir()` *return String, 会汇报哪行的cond位置出现了转向的情况，length() == 0就是没问题
