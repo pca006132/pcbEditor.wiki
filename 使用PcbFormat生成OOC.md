@@ -1,5 +1,5 @@
 #使用PcbFormat生成OOC
-先初始化PcbToOOC  
+先初始化PcbToOOC  (如果需要使用AEC作为marker，可以顺便写PcbToOOC.marker_type = true)  
 然后得根据需求提供一个CBChain物件，以供PcbToOOC.getOOC(String pcb, CBChain mode)之用  
 提供CBChain物件的方法有两种:
 * 使用PcbSettings:  
