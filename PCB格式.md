@@ -26,11 +26,13 @@
 ```
 生成新的模块(一般模式则生成新的直条，盒子模式则生成新的盒子):
 ```
-    new (x) (y) (z)
+    new <x> <y> <z>
+    如 new 1 2 3
 ```
 生成新的直CB链(无论在任何模式下都是直的，方向和一般模式的初始方向一样):
 ```
-    new (x) (y) (z) py
+    new <x> <y> <z> py
+    如 new 4 5 6 py
 ```
 在下一个CB的位置生成一个marker(ArmorStand/AreaEffectCloud):
 ```
